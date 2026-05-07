@@ -1,0 +1,280 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{house_owner_name}",
+ "creation": "2026-02-27 12:10:36.464786",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "consumer_details_tab",
+  "company",
+  "date",
+  "project",
+  "zone_name",
+  "village_name",
+  "khirak_name",
+  "house_owner_name",
+  "samagra_id",
+  "aadhar_number",
+  "mdpe_pipemtr",
+  "electrofusion_saddle",
+  "brass_ferrule",
+  "int_kfob",
+  "fta_l_type",
+  "gi_socket",
+  "gi_elbow",
+  "gi_nipple_nine",
+  "gi_nipple_thirty",
+  "tap",
+  "jointer",
+  "column_break_yqro",
+  "mobile_no",
+  "hdi_contractor_name",
+  "samagra_photo",
+  "aadhar_photo",
+  "connection_photo",
+  "house_photo",
+  "capture_location",
+  "latitude",
+  "longitude",
+  "amended_from",
+  "tab_2_tab",
+  "erp_connection_section",
+  "material_issue"
+ ],
+ "fields": [
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Site Project"
+  },
+  {
+   "fieldname": "zone_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Zone Name",
+   "options": "Zone Details NP-ll",
+   "reqd": 1
+  },
+  {
+   "fieldname": "village_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Village Name",
+   "options": "Village Details NP-ll",
+   "reqd": 1
+  },
+  {
+   "fieldname": "house_owner_name",
+   "fieldtype": "Data",
+   "label": "House Owner Name"
+  },
+  {
+   "fieldname": "samagra_id",
+   "fieldtype": "Data",
+   "label": "Samagra ID",
+   "length": 10
+  },
+  {
+   "fieldname": "aadhar_number",
+   "fieldtype": "Data",
+   "label": "Aadhar Number"
+  },
+  {
+   "fieldname": "mdpe_pipemtr",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "MDPE Pipe(mtr)",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "label": "Mobile No"
+  },
+  {
+   "fieldname": "samagra_photo",
+   "fieldtype": "Attach",
+   "label": "Samagra photo"
+  },
+  {
+   "fieldname": "aadhar_photo",
+   "fieldtype": "Attach",
+   "label": "Aadhar photo"
+  },
+  {
+   "fieldname": "connection_photo",
+   "fieldtype": "Attach",
+   "label": "Connection Photo"
+  },
+  {
+   "fieldname": "capture_location",
+   "fieldtype": "Button",
+   "label": "Capture Location"
+  },
+  {
+   "fieldname": "house_photo",
+   "fieldtype": "Attach",
+   "label": "House Photo"
+  },
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "column_break_yqro",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "latitude",
+   "fieldtype": "Float",
+   "label": "Latitude",
+   "reqd": 1
+  },
+  {
+   "fieldname": "longitude",
+   "fieldtype": "Float",
+   "label": "Longitude",
+   "reqd": 1
+  },
+  {
+   "fieldname": "electrofusion_saddle",
+   "fieldtype": "Select",
+   "label": "ElectroFusion Saddle",
+   "options": "\nElectroFusion Saddle 90MM\nElectroFusion Saddle 110MM\nElectroFusion Saddle 125MM\nElectroFusion Saddle 160MM"
+  },
+  {
+   "fieldname": "brass_ferrule",
+   "fieldtype": "Int",
+   "label": "Brass Ferrule"
+  },
+  {
+   "fieldname": "int_kfob",
+   "fieldtype": "Int",
+   "label": "FTA I Type",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "fta_l_type",
+   "fieldtype": "Int",
+   "label": "FTA L Type"
+  },
+  {
+   "fieldname": "gi_socket",
+   "fieldtype": "Int",
+   "label": "GI Socket",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "gi_elbow",
+   "fieldtype": "Int",
+   "label": "GI Elbow",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "tap",
+   "fieldtype": "Int",
+   "label": "Tap",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "jointer",
+   "fieldtype": "Int",
+   "label": "Jointer",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "khirak_name",
+   "fieldtype": "Link",
+   "label": "Khirak Name",
+   "options": "Khirak Village NP-ll"
+  },
+  {
+   "fieldname": "gi_nipple_thirty",
+   "fieldtype": "Int",
+   "label": "GI Nipple 30 Inch",
+   "options": "\n30Inch\n9Inch"
+  },
+  {
+   "fieldname": "gi_nipple_nine",
+   "fieldtype": "Int",
+   "label": "GI Nipple 9 Inch"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "HSC Inhouse NP-ll",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "tab_2_tab",
+   "fieldtype": "Tab Break",
+   "label": "ERP Connection"
+  },
+  {
+   "fieldname": "erp_connection_section",
+   "fieldtype": "Section Break",
+   "label": "ERP Connection"
+  },
+  {
+   "fieldname": "material_issue",
+   "fieldtype": "Link",
+   "label": "Material Issue",
+   "options": "Stock Entry"
+  },
+  {
+   "fieldname": "consumer_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consumer Details"
+  },
+  {
+   "fieldname": "hdi_contractor_name",
+   "fieldtype": "Link",
+   "label": "Contractor Name",
+   "options": "Contractor at Project"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-05-05 11:13:28.054379",
+ "modified_by": "Administrator",
+ "module": "HSC NP",
+ "name": "HSC Inhouse NP-ll",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
